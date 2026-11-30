@@ -1,6 +1,6 @@
 {
-  "version": "8.16",
-  "download_url": "https://github.com/kaankaya58/PetSoft-Barkod-Sistemleri/releases/download/v8.16/PetSoft_Update.zip",
-  "sha256": "40c03da06bd056c37cba0a139d7e6b861a3211fb4d0db2fef81c5a740d185c77",
-  "notes": "PetSoft v8.16: Güncelleyici sürüm kontrolü düzeltildi; aynı sürümde tekrar kurulum uyarısı kaldırıldı. POS ve Yönetim EXE dosyaları v8.15 ile birebir aynıdır."
+  "version": "8.17",
+  "download_url": "https://github.com/kaankaya58/PetSoft-Barkod-Sistemleri/releases/download/v8.17/PetSoft_Update.zip",
+  "sha256": "5b31dfec19c6fe9d922f4ac6a834db1160960cc100259c753cd226f17f3feffe",
+  "notes": "PetSoft v8.17: POS ve Yönetim uygulamalarının sürüm sabiti 8.17 olarak düzeltildi. v8.16 updater sürüm karşılaştırma düzeltmesi korunmuştur."
 }
