@@ -1,6 +1,6 @@
 {
-  "version": "8.10",
-  "download_url": "https://github.com/kaankaya58/PetSoft-Barkod-Sistemleri/releases/download/v8.10/PetSoft_Update.zip",
-  "sha256": "24f37e8e7ac84def81ba2c807db55b1739f1d92176dcc104f24c1e025bd83deb",
-  "notes": "PetSoft v8.10: Satış Geçmişi içinden herhangi bir fişi geri al; stok, kasa, cari ve sadakat kayıtlarını güvenli biçimde düzelt."
+  "version": "8.15",
+  "download_url": "https://github.com/kaankaya58/PetSoft-Barkod-Sistemleri/releases/download/v8.15/PetSoft_Update.zip",
+  "sha256": "145be23ded38069b124b274e8a0d8af3e4bd01e1a6892220aee2d080b0c6f6e4",
+  "notes": "PetSoft v8.15: Doğrulanmış #164 referans paketi; POS ve Yönetim EXE dosyaları korunmuştur."
 }
