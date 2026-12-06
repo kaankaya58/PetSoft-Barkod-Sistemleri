@@ -1,6 +1,6 @@
 {
-  "version": "8.20",
-  "download_url": "https://github.com/kaankaya58/PetSoft-Barkod-Sistemleri/releases/download/v8.20/PetSoft_Update.zip",
-  "sha256": "3eef9acb50b7309d0fbbb546b7f615c31eb27a385414b81c362dfacf10ef7578",
-  "notes": "PetSoft v8.20: POS alt menüsündeki beş seçili düğme kaldırıldı; diğer POS işlevleri ve satış akışı değiştirilmedi. v8.17 updater sürüm karşılaştırma düzeltmesi korunmuştur."
+  "version": "8.21",
+  "download_url": "https://github.com/kaankaya58/PetSoft-Barkod-Sistemleri/releases/download/v8.21/PetSoft_Update.zip",
+  "sha256": "11f7ab65e84b1bb3f3f133f8e38ced5a4d1008cccfb5aa1ebf08d2b1f60acbb1",
+  "notes": "PetSoft v8.21: İşletmeye özel sabit Can Dostum metinleri kullanıcı adıyla değiştirildi; aylık ciro raporu eklendi. v8.17 updater sürüm karşılaştırma düzeltmesi korunmuştur."
 }
