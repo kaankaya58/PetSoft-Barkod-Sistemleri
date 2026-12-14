@@ -1,6 +1,6 @@
 {
-  "version": "8.21",
-  "download_url": "https://github.com/kaankaya58/PetSoft-Barkod-Sistemleri/releases/download/v8.21/PetSoft_Update.zip",
-  "sha256": "11f7ab65e84b1bb3f3f133f8e38ced5a4d1008cccfb5aa1ebf08d2b1f60acbb1",
-  "notes": "PetSoft v8.21: İşletmeye özel sabit Can Dostum metinleri kullanıcı adıyla değiştirildi; aylık ciro raporu eklendi. v8.17 updater sürüm karşılaştırma düzeltmesi korunmuştur."
+  "version": "8.22",
+  "download_url": "https://github.com/kaankaya58/PetSoft-Barkod-Sistemleri/releases/download/v8.22/PetSoft_Update.zip",
+  "sha256": "a08a36c20702e66c6fe5ce5f9a75916337fd8601b3573cfb2934a673c8851c34",
+  "notes": "PetSoft v8.22: İşletmeye özel sabit Can Dostum metinleri kullanıcı adıyla değiştirildi; aylık ciro raporu eklendi. v8.17 updater sürüm karşılaştırma düzeltmesi korunmuştur."
 }
