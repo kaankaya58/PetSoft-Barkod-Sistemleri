@@ -1,6 +1,6 @@
 {
-  "version": "8.25",
-  "download_url": "https://github.com/kaankaya58/PetSoft-Barkod-Sistemleri/releases/download/v8.25/PetSoft_Update.zip",
-  "sha256": "748889b10afb0a52c048bf4b30d7a66510aab6bc4d55ec550734d0bcbf879e3d",
-  "notes": "PetSoft v8.25: Yönetim sol menüsü modern, renk kodlu, kompakt ve duyarlı hale getirildi. Ayrı Terazi Entegrasyon Modülü eklendi; donanım uyumluluğu deneysel olup model/protokol bazında test gerektirir."
+  "version": "8.26",
+  "download_url": "https://github.com/kaankaya58/PetSoft-Barkod-Sistemleri/releases/download/v8.26/PetSoft_Update.zip",
+  "sha256": "81a454db2f49217dbd1bd99e5520732a1bbc257a77b1f1a8ed3b61df1b908e8c",
+  "notes": "PetSoft v8.26: Fatura içe aktarma hatalarında ürün satırı, ürün adı, barkod, tedarikçi ürün kodu ve işlem aşaması ayrıntılı gösterilir."
 }
