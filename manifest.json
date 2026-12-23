@@ -1,6 +1,6 @@
 {
-  "version": "8.26",
-  "download_url": "https://github.com/kaankaya58/PetSoft-Barkod-Sistemleri/releases/download/v8.26/PetSoft_Update.zip",
-  "sha256": "81a454db2f49217dbd1bd99e5520732a1bbc257a77b1f1a8ed3b61df1b908e8c",
-  "notes": "PetSoft v8.26: Fatura içe aktarma hatalarında ürün satırı, ürün adı, barkod, tedarikçi ürün kodu ve işlem aşaması ayrıntılı gösterilir."
+  "version": "8.27",
+  "download_url": "https://github.com/kaankaya58/PetSoft-Barkod-Sistemleri/releases/download/v8.27/PetSoft_Update.zip",
+  "sha256": "238d9857b8520eccc47f0f38fde0dc6ab117d9d4fd2c0de4f5dbba8eb3f7ab00",
+  "notes": "PetSoft v8.27: Fatura içe aktarma hatalarında ürün satırı, ürün adı, barkod, tedarikçi ürün kodu ve işlem aşaması ayrıntılı gösterilir."
 }
