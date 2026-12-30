@@ -1,6 +1,6 @@
 {
-  "version": "8.28",
-  "download_url": "https://github.com/kaankaya58/PetSoft-Barkod-Sistemleri/releases/download/v8.28/PetSoft_Update.zip",
-  "sha256": "1a6b0255d543d229df4879d7d34a24b0eb57da62c476f8240d4bd0d4ceb77002",
-  "notes": "PetSoft v8.28: Satış Analizleri günlük/haftalık/aylık ürün kırılımları, tüm takvim günlerine erişim, manuel gün sonu kaydı, kârlılık ve stok/sipariş analizi."
+  "version": "8.29",
+  "download_url": "https://github.com/kaankaya58/PetSoft-Barkod-Sistemleri/releases/download/v8.29/PetSoft_Update.zip",
+  "sha256": "76db633cb644a13bf4a7964d9819c6693ecac4a6ab7912ef1a3e1b657358b95e",
+  "notes": "PetSoft v8.29: Satış Analizleri sol ana menüde bağımsız sayfadır; günlük/haftalık/aylık ürün raporları, takvimden gün seçimi, manuel geçmiş gün sonu, kârlılık ve stok/sipariş analizi. Açık Ürün Merkezi başlığı güncellendi."
 }
